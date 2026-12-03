@@ -121,6 +121,16 @@
   .cv.health .ic{background:rgba(255,255,255,.12);color:var(--olive)}
   .cv.health p{color:rgba(255,255,255,.78)}
   .cv .pill{position:absolute;top:22px;right:22px;font-size:11px;font-weight:700;background:var(--olive);color:var(--ink);padding:5px 9px;border-radius:999px}
+  /* good to know: life and health explained */
+  .learn-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+  .learn-g .cv h3{font-size:24px;line-height:1.15;margin-bottom:12px}
+  .learn-g .cv>p{font-size:16px;margin-bottom:12px}
+  .learn-g .lt{list-style:none;display:grid;gap:12px;margin:0 0 16px}
+  .learn-g .lt li{color:var(--mut);font-size:15.5px}
+  .learn-g .lt b{color:var(--ink)}
+  .learn-g .lt-n{margin-bottom:18px}
+  .learn-g .lt-n a{color:var(--green);font-weight:700;text-decoration:underline}
+  @media(max-width:900px){.learn-g{grid-template-columns:1fr}}
   .also{margin-top:22px;font-size:15px;color:var(--mut)}
   .also b{color:var(--ink)}
 
@@ -476,14 +486,14 @@
 
       <div class="ib-p" id="p-life">
         <div class="ib-l">
-          <a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Life insurance</a>
+          <a href="#life-types">Types of life insurance</a>
         </div>
         <a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get a life quote</b><span>Protect the people who count on you →</span></a>
       </div>
 
       <div class="ib-p" id="p-health">
         <div class="ib-l">
-          <a href="https://www.allianceia.com/insurance-center/products/health-insurance/">Individual &amp; family health</a>
+          <a href="#health-faq">Individual &amp; family health</a>
           <a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Group health</a>
           <a href="https://www.allianceia.com/insurance-center/products/health-insurance/medicare-supplement/">Medicare Supplement</a>
           <a href="https://www.allianceia.com/insurance-center/products/health-insurance/medicare-part-c/">Medicare Part C</a>
@@ -631,6 +641,40 @@
         </div>
       </div>
       <p class="also rv"><b>We also cover:</b> motorcycle, RV, umbrella, short-term medical and dental.</p>
+    </div>
+  </section>
+
+  <!-- Good to know: life and health explained -->
+  <section class="alt" id="learn">
+    <div class="wrap">
+      <div class="rv">
+        <span class="eyebrow">Good to know</span>
+        <h2 class="h2">Life and health insurance, explained simply.</h2>
+      </div>
+      <div class="learn-g">
+        <div class="cv rv" id="life-types">
+          <h3>Which type of life insurance is right for me?</h3>
+          <ul class="lt">
+            <li><b>Term life:</b> coverage for a set number of years, such as 10, 20 or 30. It has the lowest cost, which makes it a good fit for protecting your family while you have a mortgage or children at home.</li>
+            <li><b>Whole life:</b> coverage for your entire life, with a fixed premium and a cash value that grows over time.</li>
+            <li><b>Universal life:</b> lifetime coverage with flexible premiums and a cash value. Some versions are tied to market or index performance.</li>
+            <li><b>Final expense:</b> a smaller policy to cover funeral costs and final bills, often with simple approval.</li>
+          </ul>
+          <p class="lt-n">Not sure which fits? <a href="tel:+17025277575">Call or text us</a> for a quick quote and a plain-English recommendation.</p>
+          <a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a life quote</a>
+        </div>
+        <div class="cv rv" id="health-faq">
+          <h3>Is my pre-existing condition covered by a health insurance plan?</h3>
+          <p>Yes, in most cases. A pre-existing condition is a health condition you had before your coverage started.</p>
+          <ul class="lt">
+            <li><b>ACA plans</b> (Marketplace plans and most individual, family and employer plans): they cannot turn you down, charge you more, or make you wait for coverage because of a pre-existing condition. You can enroll during Open Enrollment or a Special Enrollment Period.</li>
+            <li><b>Short-term and limited plans:</b> these are not required to cover pre-existing conditions, and many don't. Read the plan details before you buy.</li>
+            <li><b>Medicare Supplement plans:</b> pre-existing condition rules depend on when you enroll, so the best time to apply is when you first become eligible.</li>
+          </ul>
+          <p class="lt-n">Not sure which type of plan you're looking at? <a href="tel:+17025277575">Call or text us</a>. We'll check your options and make sure the plan you pick covers what matters to you.</p>
+          <a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a health quote</a>
+        </div>
+      </div>
     </div>
   </section>
 
