@@ -44,9 +44,11 @@
 
   /* top bar for existing clients */
   .topbar{background:var(--ink);color:rgba(255,255,255,.78);font-size:13px}
-  .tb{display:flex;justify-content:flex-end;align-items:center;gap:10px;height:38px}
-  .portal{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:600;padding:5px 11px;border-radius:8px;background:rgba(183,186,100,.22);border:1px solid rgba(183,186,100,.45);transition:background .2s}
-  .portal:hover{background:rgba(183,186,100,.38)}
+  .tb{display:flex;justify-content:flex-end;align-items:center;gap:14px;height:56px}
+  .tb-l{font-size:15px}
+  .portal{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:16px;padding:10px 22px;border-radius:10px;background:rgba(183,186,100,.5);border:1px solid rgba(183,186,100,.8);transition:background .2s}
+  .portal svg{width:18px;height:18px}
+  .portal:hover{background:rgba(183,186,100,.75)}
 
   /* header */
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(227,229,214,.7)}
@@ -84,7 +86,7 @@
   .photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1.08;box-shadow:var(--shadow);background:#e9e6df}
   .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
   .photo::after{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,rgba(17,22,17,.55),transparent)}
-  .cap{position:absolute;left:22px;top:20px;z-index:2;color:#fff;font-size:14px;line-height:1.35;max-width:60%}
+  .cap{position:absolute;left:106px;top:24px;z-index:2;color:#fff;font-size:14px;line-height:1.35;max-width:calc(100% - 128px)}
   .cap b{display:block;font-family:'Plus Jakarta Sans';font-size:16px}
   .compare{position:absolute;left:-8px;bottom:-6px;width:300px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px -26px rgba(17,22,17,.45);padding:14px;z-index:3}
   .compare .ch{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--mut);margin-bottom:10px}
@@ -101,7 +103,7 @@
 
   /* open enrollment */
   .oe{padding:0;margin-top:-40px;position:relative;z-index:5}
-  .oe-card{background:var(--ink);color:#fff;border-radius:24px;padding:30px 34px;display:grid;grid-template-columns:auto 1fr 1fr auto;gap:28px;align-items:center;box-shadow:var(--shadow);background-image:radial-gradient(60% 120% at 100% 0%,rgba(183,186,100,.28),transparent 60%)}
+  .oe-card{background:var(--ink);color:#fff;border-radius:24px;padding:30px 34px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;box-shadow:var(--shadow);background-image:radial-gradient(60% 120% at 100% 0%,rgba(183,186,100,.28),transparent 60%)}
   .oe .tagline{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--olive)}
   .oe .tagline + div{font-family:'Plus Jakarta Sans';font-weight:800;font-size:22px;letter-spacing:-.02em;margin-top:4px}
   .oe .d{border-left:1px solid rgba(255,255,255,.14);padding-left:24px;font-size:15px;color:rgba(255,255,255,.78)}
@@ -284,7 +286,7 @@
     .visual .compare{display:none}
     .visual{padding:0}
     .photo{aspect-ratio:4/5}
-    .cap{left:14px;top:14px;font-size:12px;max-width:80%}.cap b{font-size:14px}
+    .cap{left:84px;top:16px;font-size:12px;max-width:calc(100% - 100px)}.cap b{font-size:14px}
     .float{font-size:11px;padding:7px 10px;top:auto;bottom:14px;right:auto;left:14px}
     .tb{justify-content:space-between}
     .nav-r .tel,.nav-r .es{display:none}
@@ -307,7 +309,7 @@
     .visual .compare{display:block;left:12px;right:12px;width:auto;bottom:-10px}
     .photo{aspect-ratio:1/1.08}
     .float{right:10px;left:auto;top:14px;bottom:auto;font-size:13px;padding:10px 14px}
-    .cap{top:auto;bottom:auto;top:64px}
+    .cap{left:14px;top:80px;max-width:calc(100% - 28px)}
   }
   .nav-r .tel{display:inline-flex;align-items:center;gap:8px}
   @media (max-width:860px){
@@ -321,8 +323,8 @@
   .vid-btn{display:inline-flex;align-items:center;gap:10px;font:600 15px Inter,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);padding:10px 18px 10px 10px;border-radius:14px;cursor:pointer;transition:border-color .2s,transform .2s}
   .vid-btn:hover{border-color:var(--leaf);transform:translateY(-1px)}
   .vid-btn .play{width:32px;height:32px;border-radius:50%;background:var(--olive);color:var(--ink);display:grid;place-items:center;padding-left:2px}
-  .photo-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:68px;height:68px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--green);display:grid;place-items:center;cursor:pointer;padding-left:4px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s}
-  .photo-play:hover{transform:translate(-50%,-50%) scale(1.07)}
+  .photo-play{position:absolute;left:22px;top:20px;z-index:3;width:68px;height:68px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--green);display:grid;place-items:center;cursor:pointer;padding-left:4px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s}
+  .photo-play:hover{transform:scale(1.07)}
   .photo-play .ring{position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(255,255,255,.7);animation:ring 2s infinite}
   @keyframes ring{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.35);opacity:0}}
   .vmodal{position:fixed;inset:0;z-index:100;background:rgba(10,14,10,.78);backdrop-filter:blur(6px);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
@@ -335,7 +337,7 @@
   .vfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;color:rgba(255,255,255,.8);font-size:14px}
   .vfoot b{color:#fff}
   .vfoot .btn{padding:11px 16px;font-size:14px;background:var(--olive);color:var(--ink);box-shadow:none}
-  @media (max-width:640px){.photo-play{width:56px;height:56px}}
+  @media (max-width:640px){.photo-play{width:56px;height:56px;left:14px;top:14px}}
 
   /* insurance menu bar */
   .nav-r{margin-left:auto}
@@ -414,8 +416,8 @@
   @media (max-width:860px){section{scroll-margin-top:240px}}
   @media (max-width:640px){
     section{scroll-margin-top:170px}
-    .tb{height:34px;font-size:12.5px}
-    .portal{padding:4px 10px}
+    .tb{height:48px;font-size:12.5px}
+    .portal{padding:7px 13px;font-size:14px;gap:6px}.portal svg{width:15px;height:15px}
   }
 </style>
 <style>.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}.social a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;transition:background .15s,transform .15s}footer .social a:hover{background:var(--leaf);color:#fff;transform:translateY(-2px)}</style>
@@ -426,7 +428,7 @@
 <div class="topbar">
 <div class="wrap tb">
 <a class="tb-es" href="agente-de-seguros-en-espanol-las-vegas/">Se habla español</a><span class="tb-l">Existing client?</span>
-<a class="portal" href="https://my.gloveboxapp.com/?agencyId=5942">Client portal <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="14"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="portal" href="https://my.gloveboxapp.com/?agencyId=5942">Client Portal <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24" width="14"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </div>
 <div class="wrap nav">
@@ -441,7 +443,7 @@
 </nav> <div class="nav-r">
 <a aria-label="Text or call (702) 527-7575" class="tel" href="tel:+17025277575"><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="16"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"></path></svg><span class="tl">Text or call </span><span class="tn">(702) 527-7575</span></a>
 <a class="es" href="agente-de-seguros-en-espanol-las-vegas/">Se habla español</a>
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" id="hdrQuote">Get a free quote</a>
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener" id="hdrQuote">Get a Quote</a>
 </div>
 </div>
 <nav aria-label="Insurance we offer" class="ibar">
@@ -452,7 +454,7 @@
 <button aria-expanded="false" class="ib-t" data-p="p-biz">Business <svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></button>
 <button aria-expanded="false" class="ib-t hot" data-p="p-health"><i class="live"></i>Health <svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></button>
 <button aria-expanded="false" class="ib-t" data-p="p-life">Life <svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></button>
-<a class="ib-q" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a quote →</a>
+<a class="ib-q" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a quote →</a>
 </div>
 <div class="ib-p" id="p-auto">
 <div class="ib-l">
@@ -467,7 +469,7 @@
 <a href="insurance-center/products/atv-insurance/">ATV</a>
 <a href="insurance-center/products/business-insurance/commercial-auto-insurance/">Commercial auto</a>
 </div>
-<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get an auto quote</b><span>We compare 50+ companies for you →</span></a>
+<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener"><b>Get an auto quote</b><span>We compare 50+ companies for you →</span></a>
 </div>
 <div class="ib-p" id="p-home">
 <div class="ib-l">
@@ -482,18 +484,18 @@
 <a href="insurance-center/products/home-insurance/fire-insurance/">Fire</a>
 <a href="insurance-center/products/umbrella-insurance-coverage/">Umbrella</a>
 </div>
-<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get a home quote</b><span>First home or forever home →</span></a>
+<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener"><b>Get a home quote</b><span>First home or forever home →</span></a>
 </div>
 <div class="ib-p" id="p-life">
 <div class="ib-l">
 <a href="#life-types">Types of life insurance</a>
 </div>
-<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get a life quote</b><span>Protect the people who count on you →</span></a>
+<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener"><b>Get a life quote</b><span>Protect the people who count on you →</span></a>
 </div>
 <div class="ib-p" id="p-health">
 <div class="ib-l">
 <a href="#health-faq">Individual &amp; family health</a>
-<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Group health</a>
+<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Group health</a>
 <a href="insurance-center/products/health-insurance/medicare-supplement/">Medicare Supplement</a>
 <a href="insurance-center/products/health-insurance/medicare-part-c/">Medicare Part C</a>
 <a href="insurance-center/products/health-insurance/medicare-part-d/">Medicare Part D</a>
@@ -502,15 +504,15 @@
 <a href="insurance-center/products/health-insurance/vision-insurance/">Vision</a>
 <a href="insurance-center/products/pet-insurance/">Pet</a>
 </div>
-<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get a health quote</b><span>Open enrollment is on now →</span></a>
+<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener"><b>Get a health quote</b><span>Open enrollment is on now →</span></a>
 </div>
 <div class="ib-p" id="p-biz">
 <div class="ib-l">
 <a href="insurance-center/products/business-insurance/business-liability-insurance/">General liability</a>
 <a href="insurance-center/products/business-insurance/workers-compensation-2/">Workers' comp</a>
 <a href="insurance-center/products/business-insurance/">Business owners' policy</a>
-<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Bonds</a>
-<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Group health</a>
+<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Bonds</a>
+<a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Group health</a>
 <a href="insurance-center/products/business-insurance/cyber-liability-insurance/">Cyber liability</a>
 <a href="insurance-center/products/business-insurance/property/">Business property</a>
 <a href="insurance-center/products/business-insurance/commercial-auto-insurance/">Commercial auto</a>
@@ -518,7 +520,7 @@
 <a href="insurance-center/products/business-insurance/business-crime-insurance/">Business crime</a>
 <a href="insurance-center/products/umbrella-insurance-coverage/">Commercial umbrella</a>
 </div>
-<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select"><b>Get a business quote</b><span>So you can focus on your business →</span></a>
+<a class="ib-cta" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener"><b>Get a business quote</b><span>So you can focus on your business →</span></a>
 </div>
 </div>
 
@@ -532,12 +534,12 @@
 <span class="label"><i></i>Woman-owned · Locally owned · Independent insurance broker in Las Vegas</span>
 <a class="hero-rev" href="#reviews">
 <span class="hr-num">4.9</span>
-<span class="hr-r"><span aria-hidden="true" class="st">★★★★★</span><span><b>913 Google reviews</b> · Read what customers say</span></span>
+<span class="hr-r"><span aria-hidden="true" class="st">★★★★★</span><span><b>946 Google reviews</b> · Read what customers say</span></span>
 </a>
 <h1>We compare 50+ insurance companies. <span>You keep the savings.</span></h1>
 <p class="lead">Auto, home, life, health and business insurance for Nevada families and business owners. One call, one local team, and we shop the market for you. We represent you, not the insurance company.</p>
 <div class="hero-cta">
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a free quote
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a Quote
             <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <button class="vid-btn" data-video=""><span class="play"><svg fill="currentColor" height="12" viewbox="0 0 24 24" width="12"><path d="M7 4.5v15l13-7.5z"></path></svg></span>A message from the owner</button>
 </div>
@@ -569,9 +571,8 @@
 <div class="wrap">
 <div class="oe-card rv">
 <div><div class="tagline">Open enrollment is on now</div><div>Don't miss your window.</div></div>
-<div class="d"><b>Medicare</b>Change your plan by December 7.</div>
-<div class="d"><b>Individual health plans</b>Sign up by January 15.</div>
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Review my health options</a>
+<div class="d"><b>Individual health plans</b>Enrollment has been extended to January 31, 2027.</div>
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Review my health options</a>
 <div class="note">We compare plans side by side and explain them in plain words, in English or Spanish.</div>
 </div>
 </div>
@@ -579,7 +580,7 @@
 <!-- 3b. Review strip -->
 <section aria-label="Customer reviews" class="rstrip">
 <div class="wrap rstrip-h rv">
-<div class="big"><span aria-hidden="true" class="st">★★★★★</span><b>4.9 from 913 Google reviews</b></div>
+<div class="big"><span aria-hidden="true" class="st">★★★★★</span><b>4.9 from 946 Google reviews</b></div>
 <a href="https://share.google/ZS5BJQPR3bGupuJ5M">See all reviews on Google →</a>
 </div>
 <div class="fade">
@@ -658,7 +659,7 @@
 <li><b>Final expense:</b> a smaller policy to cover funeral costs and final bills, often with simple approval.</li>
 </ul>
 <p class="lt-n">Not sure which fits? <a href="tel:+17025277575">Call or text us</a> for a quick quote and a plain-English recommendation.</p>
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a life quote</a>
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a life quote</a>
 </div>
 <div class="cv rv" id="health-faq">
 <h3>Is my pre-existing condition covered by a health insurance plan?</h3>
@@ -669,7 +670,7 @@
 <li><b>Medicare Supplement plans:</b> pre-existing condition rules depend on when you enroll, so the best time to apply is when you first become eligible.</li>
 </ul>
 <p class="lt-n">Not sure which type of plan you're looking at? <a href="tel:+17025277575">Call or text us</a>. We'll check your options and make sure the plan you pick covers what matters to you.</p>
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a health quote</a>
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a health quote</a>
 </div>
 </div>
 </div>
@@ -683,7 +684,7 @@
 </div>
 <div class="rsum rv">
 <div class="rs-score"><span class="rs-num">4.9</span><span aria-hidden="true" class="rs-stars">★★★★★</span></div>
-<div class="rs-txt"><b>913 Google reviews</b><span>from Las Vegas families and business owners</span></div>
+<div class="rs-txt"><b>946 Google reviews</b><span>from Las Vegas families and business owners</span></div>
 <a class="rs-link" href="https://share.google/ZS5BJQPR3bGupuJ5M">Read all our reviews on Google
           <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
 </div>
@@ -719,7 +720,7 @@
 <div class="q"><span>Company 4</span><div class="bar"><i></i></div><span></span></div>
 <div class="q"><span>Company 5</span><div class="bar"><i></i></div><span></span></div>
 </div>
-<div class="app-foot"><span>Illustration only. Your real options come with your free quote.</span><a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get mine →</a></div>
+<div class="app-foot"><span>Illustration only. Your real options come with your free quote.</span><a href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get mine →</a></div>
 </div>
 </div>
 </section>
@@ -769,7 +770,7 @@
 <p>Tell us what you need, and we'll compare over 50 companies for you. It's free, and there's no obligation.</p>
 </div>
 <div class="final-box rv">
-<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a free quote
+<a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a Quote
           <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a class="tel" href="tel:+17025277575">Or text or call (702) 527-7575</a>
 </div>
@@ -819,12 +820,12 @@
 <div class="vbox">
 <button aria-label="Close video" class="vclose" id="vclose">×</button>
 <div class="vframe"><iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen="" id="ownerVideo" referrerpolicy="strict-origin-when-cross-origin" title="A message from the owner"></iframe></div>
-<div class="vfoot"><span><b>Rainy Justice</b> · Owner, Alliance Insurance Agency</span><a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a free quote</a></div>
+<div class="vfoot"><span><b>Rainy Justice</b> · Owner, Alliance Insurance Agency</span><a class="btn" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a Quote</a></div>
 </div>
 </div>
 <div class="mbar">
 <a class="c" href="tel:+17025277575">Text or call</a>
-<a class="g" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select">Get a free quote</a>
+<a class="g" href="https://ac3383c4-65c6-431a-af5e-d87d0d1088e4.quotes.iwantinsurance.com/select" target="_blank" rel="noopener">Get a Quote</a>
 </div>
 <script>
   // owner video pop-up
