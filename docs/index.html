@@ -45,7 +45,9 @@
   /* top bar for existing clients */
   .topbar{background:var(--ink);color:rgba(255,255,255,.78);font-size:13px}
   .tb{display:flex;justify-content:flex-end;align-items:center;gap:14px;height:56px}
-  .tb-l{font-size:15px}
+  .tb-l{font-size:15px;white-space:nowrap}
+  .portal{white-space:nowrap}
+  @media (max-width:520px){.tb-l{display:none}}
   .portal{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:16px;padding:10px 22px;border-radius:10px;background:rgba(183,186,100,.5);border:1px solid rgba(183,186,100,.8);transition:background .2s}
   .portal svg{width:18px;height:18px}
   .portal:hover{background:rgba(183,186,100,.75)}
